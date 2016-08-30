@@ -26,15 +26,15 @@ Steps:
 5. Once this process completes, you can open up the VM within VirtualBox and login. The default credentials are U: vagrant and P: vagrant.
 
 ## Included Vulnerabilities
-GlassFish
-Apache Struts
-Tomcat
-Jenkins
-IIS
-psexec
-SSH
-WinRM
-chinese caidao
+* GlassFish
+* Apache Struts
+* Tomcat
+* Jenkins
+* IIS
+* psexec
+* SSH
+* WinRM
+* chinese caidao
 
 
 
