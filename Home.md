@@ -36,5 +36,8 @@ Steps:
 * WinRM
 * chinese caidao
 
+## Contributing
+Want to add more vulnerabilities to Metasploitable3, or just want to fix a few bugs? Check out [this page](https://github.com/rapid7/metasploitable3/wiki/Contributing) for more details.
+
 
 
