@@ -1,3 +1,4 @@
+# GlassFish
 ## Ports
 * 4848 - HTTP
 * 8080 - HTTP
@@ -21,3 +22,19 @@
 ## Modules
 * exploits/multi/http/glassfish_deployer
 * auxiliary/scanner/http/glassfish_login
+
+# Apache Struts
+
+# Tomcat
+
+# Jenkins
+
+# IIS
+
+# psexec
+
+# SSH
+
+# WinRM
+
+# chinese caidao
