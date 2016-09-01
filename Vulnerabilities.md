@@ -117,8 +117,7 @@
 * 139 - NetBIOS
 
 ## Credentials
-* U: vagrant
-* P: vagrant
+* Any credentials valid for Metasploitable3 should work. See the list [here](https://github.com/rapid7/metasploitable3/wiki/Configuration#credentials)
 
 ## Access
 * Use the [psexec tool](https://technet.microsoft.com/en-us/sysinternals/pxexec.aspx) to run commands remotely on the target.
@@ -138,8 +137,7 @@
 * 22 - SSH
 
 ## Credentials
-* U: vagrant
-* P: vagrant
+* Any credentials valid for Metasploitable3 should work. See the list [here](https://github.com/rapid7/metasploitable3/wiki/Configuration#credentials)
 
 ## Access
 * Use an SSH client to connect and run commands remotely on the target.
@@ -157,8 +155,7 @@
 * 5986 - HTTPS
 
 ## Credentials
-* U: vagrant
-* P: vagrant
+* Any credentials valid for Metasploitable3 should work. See the list [here](https://github.com/rapid7/metasploitable3/wiki/Configuration#credentials)
 
 ## Access
 
@@ -175,8 +172,7 @@
 * 80 - HTTP
 
 ## Credentials
-* U: vagrant
-* P: vagrant
+* Any credentials valid for Metasploitable3 should work. See the list [here](https://github.com/rapid7/metasploitable3/wiki/Configuration#credentials)
 
 ## Access
 * Point your browser on metasploitable3 to http://localhost/caidao.asp
