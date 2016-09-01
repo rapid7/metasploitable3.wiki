@@ -27,15 +27,15 @@ Steps:
 5. Once this process completes, you can open up the VM within VirtualBox and login. The default credentials are U: vagrant and P: vagrant.
 
 ## Vulnerable Services
-* [GlassFish](https://github.com/rapid7/metasploitable3/wiki/GlassFish)
-* Apache Struts
-* Tomcat
-* Jenkins
-* IIS
-* psexec
-* SSH
-* WinRM
-* chinese caidao
+* [GlassFish](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#glassfish)
+* [Apache Struts](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#apache-struts)
+* [Tomcat])(https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#tomcat)
+* [Jenkins](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#jenkins)
+* [IIS](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#iis)
+* [psexec](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#psexec)
+* [SSH](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#ssh)
+* [WinRM](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#winrm)
+* [chinese caidao](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#chinese-caidao)
 
 ## Contributing
 Want to add more vulnerabilities to Metasploitable3, or just want to fix a few bugs? Check out [this page](https://github.com/rapid7/metasploitable3/wiki/Contributing) for more details.
