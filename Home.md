@@ -29,7 +29,7 @@ Steps:
 ## Vulnerable Services
 * [GlassFish](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#glassfish)
 * [Apache Struts](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#apache-struts)
-* [Tomcat])(https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#tomcat)
+* [Tomcat](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#tomcat)
 * [Jenkins](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#jenkins)
 * [IIS](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#iis)
 * [psexec](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#psexec)
