@@ -80,8 +80,8 @@
 * Point your browser on Metasploitable3 to http://localhost:8383.
 
 ## Start/Stop
-* Stop: Open services.msc. Stop the Jenkins service.
-* Start: Open services.msc. Start the Jenkins service.
+* Stop: Open services.msc. Stop the jenkins service.
+* Start: Open services.msc. Start the jenkins service.
 
 ## Vulnerabilities
 
@@ -102,8 +102,8 @@
 * Point your browser on Metasploitable3 to http://localhost.
 
 ## Start/Stop
-* Stop: Open services.msc. Stop the Jenkins service.
-* Start: Open services.msc. Start the Jenkins service.
+* Stop: Open services.msc. Stop the World Wide Web Publishing service.
+* Start: Open services.msc. Start the World Wide Web Publishing service.
 
 ## Vulnerabilities
 * CVE-2015-1635
@@ -160,7 +160,8 @@
 ## Access
 
 ## Start/Stop
-* Enabled by default
+* Stop: Open services.msc. Stop the Windows Remote Management service.
+* Start: Open services.msc. Start the Windows Remote Management service.
 
 ## Vulnerabilities
 * Multiple users with weak passwords exist on the target. Those passwords can be easily cracked and WinRM can be used to run remote code on the target.
@@ -183,6 +184,8 @@
 * Point your browser on metasploitable3 to http://localhost/caidao.asp
 
 ## Start/Stop
+* Stop: Open services.msc. Stop the World Wide Web Publishing service.
+* Start: Open services.msc. Start the World Wide Web Publishing service.
 
 ## Vulnerabilities
 
