@@ -2,17 +2,17 @@
 
 Metasploitable3 is a VM that is built from the ground up with a large amount of security vulnerabilities. It is intended to be used as a target for testing exploits with [metasploit](https://github.com/rapid7/metasploit-framework).
 
-## Differences between Metasploitable 3 and Older Versions of Metasploitable
+## Differences between Metasploitable 3 and the older versions
 
 Previous versions of Metasploitable were distributed as a VM snapshot where everything was set up and saved in that state. Metasploitable 3 introduces a new approach: dynamically building the VM image. It utilizes [Packer](https://www.packer.io/), [Vagrant](https://www.vagrantup.com/), and a ton of scripts to go from nothing to a fully functional, exploitable VM within minutes.
 
-# Benefits of the New Approach
+## Benefits of the new approach
 
 There are a lot of benefits to this new method of building. We can easily apply the same exploits on multiple operating systems, build for multiple virtualization platforms, and best of all, accept contributions from the community.
 
-## First Build
+## Building Metasploitable 3
 
-Now that we've covered the what and why, let's take a look at the requirements for running Metasploitable 3:
+Now that we've covered the what and the why, let's take a look at the requirements for running Metasploitable 3:
 
 * [Packer](https://www.packer.io/intro/getting-started/setup.html)
 * [Vagrant](https://www.vagrantup.com/docs/installation/)
