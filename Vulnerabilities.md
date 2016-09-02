@@ -166,6 +166,11 @@
 * Multiple users with weak passwords exist on the target. Those passwords can be easily cracked and WinRM can be used to run remote code on the target.
 
 ## Modules
+* modules/auxiliary/scanner/winrm/winrm_cmd
+* modules/auxiliary/scanner/winrm/winrm_wql
+* modules/auxiliary/scanner/winrm/winrm_login
+* modules/auxiliary/scanner/winrm/winrm_auth_methods
+* modules/exploits/windows/winrm/winrm_script_exec
 
 # chinese caidao
 ## Ports
@@ -182,5 +187,5 @@
 ## Vulnerabilities
 
 ## Modules
-* exploits/multi/http/caidao_php_backdoor_exec.rb
-* auxiliary/scanner/http/caidao_bruteforce_login.rb
+* exploits/multi/http/caidao_asp_backdoor_exec
+* auxiliary/scanner/http/caidao_bruteforce_login
