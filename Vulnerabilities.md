@@ -1,68 +1,68 @@
 # GlassFish
-## Ports
+### Ports
 * 4848 - HTTP
 * 8080 - HTTP
 * 8181 - HTTPS
 
-## Credentials
+### Credentials
 * Username: admin
 * Password: vagrant
 
-## Access
+### Access
 * On Metasploitable3, point your browser to http://localhost:4848.
 * Login with the above credentials.
 
-## Start/Stop
+### Start/Stop
 * Stop: Open task manager and kill the java.exe process running glassfish
 * Start: Go to Task Scheduler and find the corresponding task. Right-click and select Run.
 
-## Vulnerabilities
+### Vulnerabilities
 
 
-## Modules
+### Modules
 * exploits/multi/http/glassfish_deployer
 * auxiliary/scanner/http/glassfish_login
 
 # Apache Struts
-## Ports
+### Ports
 * 8282 - HTTP
 
-## Credentials
+### Credentials
 * Apache Tomcat Web Application Manager
   * U: sploit
   * P: sploit
 
-## Access
+### Access
 * To access the vulnerable application, point your browser on Metasploitable3 to http://localhost:8282/struts2-rest-showcase
 * To access the Apache Tomcat Manager, point your browser on Metasploitable3 to http://localhost:8282. Login with the above credentials.
 
-## Start/Stop
+### Start/Stop
 * Stop: Open services.msc. Stop the Apache Tomcat 8.0 Tomcat8 service.
 * Start: Open services.msc. Start the Apache Tomcat 8.0 Tomcat8 service.
 
-## Vulnerabilities
+### Vulnerabilities
 
-## Modules
+### Modules
 * exploit/multi/http/struts_dmi_rest_exec
 
 # Tomcat
-## Ports
+### Ports
 * 8282 - HTTP
 
-## Credentials
+### Credentials
 * U: sploit
 * P: sploit
 
-## Access
+### Access
 * To access the Apache Tomcat Manager, point your browser on Metasploitable3 to http://localhost:8282. Login with the above credentials.
 
-## Start/Stop
+### Start/Stop
 * Stop: Open services.msc. Stop the Apache Tomcat 8.0 Tomcat8 service.
 * Start: Open services.msc. Start the Apache Tomcat 8.0 Tomcat8 service.
 
-## Vulnerabilities
+### Vulnerabilities
 
-## Modules
+### Modules
 * /auxiliary/scanner/http/tomcat_enum
 * /auxiliary/scanner/http/tomcat_mgr_login
 * /exploits/multi/http/tomcat_mgr_deploy
@@ -70,103 +70,103 @@
 * /post/windows/gather/enum_tomcat
 
 # Jenkins
-## Ports
+### Ports
 * 8383 - HTTP
 
-## Credentials
+### Credentials
 * None enabled by default
 
-## Access
+### Access
 * Point your browser on Metasploitable3 to http://localhost:8383.
 
-## Start/Stop
+### Start/Stop
 * Stop: Open services.msc. Stop the jenkins service.
 * Start: Open services.msc. Start the jenkins service.
 
-## Vulnerabilities
+### Vulnerabilities
 
-## Modules
+### Modules
 * exploits/multi/http/jenkins_script_console
 * auxiliary/scanner/http/jenkins_enum
 
 # IIS
-## Ports
+### Ports
 * 80 - HTTP
 * 81 - HTTPS
 
-## Credentials
+### Credentials
 * U: vagrant
 * P: vagrant
 
-## Access
+### Access
 * Point your browser on Metasploitable3 to http://localhost.
 
-## Start/Stop
+### Start/Stop
 * Stop: Open services.msc. Stop the World Wide Web Publishing service.
 * Start: Open services.msc. Start the World Wide Web Publishing service.
 
-## Vulnerabilities
+### Vulnerabilities
 * CVE-2015-1635
 
-## Modules
+### Modules
 * auxiliary/dos/http/ms15_034_ulonglongadd
 
 # psexec
-## Ports
+### Ports
 * 445 - SMB
 * 139 - NetBIOS
 
-## Credentials
+### Credentials
 * Any credentials valid for Metasploitable3 should work. See the list [here](https://github.com/rapid7/metasploitable3/wiki/Configuration#credentials)
 
-## Access
+### Access
 * Use the [psexec tool](https://technet.microsoft.com/en-us/sysinternals/pxexec.aspx) to run commands remotely on the target.
 
-## Start/Stop
+### Start/Stop
 * Enabled by default
 
-## Vulnerabilities
+### Vulnerabilities
 * Multiple users with weak passwords exist on the target. Those passwords can be easily cracked and used to run remote code using psexec.
 
-## Modules
+### Modules
 * exploits/windows/smb/psexec
 * exploits/windows/smb/psexec_psh
 
 # SSH
-## Ports
+### Ports
 * 22 - SSH
 
-## Credentials
+### Credentials
 * Any credentials valid for Metasploitable3 should work. See the list [here](https://github.com/rapid7/metasploitable3/wiki/Configuration#credentials)
 
-## Access
+### Access
 * Use an SSH client to connect and run commands remotely on the target.
 
-## Start/Stop
+### Start/Stop
 * Enabled by default
 
-## Vulnerabilities
+### Vulnerabilities
 * Multiple users with weak passwords exist on the target. Those passwords can be easily cracked. Once a session is opened, remote code can be executed using SSH.
 
-## Modules
+### Modules
 
 # WinRM
-## Ports
+### Ports
 * 5986 - HTTPS
 
-## Credentials
+### Credentials
 * Any credentials valid for Metasploitable3 should work. See the list [here](https://github.com/rapid7/metasploitable3/wiki/Configuration#credentials)
 
-## Access
+### Access
 
-## Start/Stop
+### Start/Stop
 * Stop: Open services.msc. Stop the Windows Remote Management service.
 * Start: Open services.msc. Start the Windows Remote Management service.
 
-## Vulnerabilities
+### Vulnerabilities
 * Multiple users with weak passwords exist on the target. Those passwords can be easily cracked and WinRM can be used to run remote code on the target.
 
-## Modules
+### Modules
 * modules/auxiliary/scanner/winrm/winrm_cmd
 * modules/auxiliary/scanner/winrm/winrm_wql
 * modules/auxiliary/scanner/winrm/winrm_login
@@ -174,21 +174,21 @@
 * modules/exploits/windows/winrm/winrm_script_exec
 
 # chinese caidao
-## Ports
+### Ports
 * 80 - HTTP
 
-## Credentials
+### Credentials
 * Any credentials valid for Metasploitable3 should work. See the list [here](https://github.com/rapid7/metasploitable3/wiki/Configuration#credentials)
 
-## Access
+### Access
 * Point your browser on metasploitable3 to http://localhost/caidao.asp
 
-## Start/Stop
+### Start/Stop
 * Stop: Open services.msc. Stop the World Wide Web Publishing service.
 * Start: Open services.msc. Start the World Wide Web Publishing service.
 
-## Vulnerabilities
+### Vulnerabilities
 
-## Modules
+### Modules
 * exploits/multi/http/caidao_asp_backdoor_exec
 * auxiliary/scanner/http/caidao_bruteforce_login
