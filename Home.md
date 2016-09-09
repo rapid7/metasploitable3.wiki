@@ -15,7 +15,7 @@ There are a lot of benefits to this new method of building. We can easily apply 
 Now that we've covered the what and the why, let's take a look at the requirements for running Metasploitable 3:
 
 * [Packer](https://www.packer.io/intro/getting-started/setup.html)
-* [Vagrant](https://www.vagrantup.com/docs/installation/)
+* [Vagrant](https://www.vagrantup.com/docs/installation/) NOTE: There is a bug in the latest version of Vagrant that is causing the provisioning to fail. This can be worked around by using Vagrant 1.8.1.
 * [Vagrant Reload Plugin](https://github.com/aidanns/vagrant-reload#installation)
 * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 * Internet connection
