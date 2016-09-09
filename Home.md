@@ -28,6 +28,9 @@ To build Metasploitable 3:
 4. To start the VM, run the command `vagrant up`. This will start up the VM and run all of the installation and configuration scripts necessary to set everything up. This takes about 10 minutes.
 5. Once this process completes, you can open up the VM within VirtualBox and login. The default credentials are U: vagrant and P: vagrant.
 
+To re-build:
+You can easily wipe the system out and start over if you break something, or just want to start from scratch. Simply run the command `vagrant destroy` and it will delete the box from your virtualization platform. Running `vagrant up` again will re-create and re-provision the VM.
+
 ## Vulnerable Services
 * [GlassFish](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#glassfish)
 * [Apache Struts](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#apache-struts)
