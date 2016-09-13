@@ -167,11 +167,11 @@
 * Multiple users with weak passwords exist on the target. Those passwords can be easily cracked and WinRM can be used to run remote code on the target.
 
 ### Modules
-* modules/auxiliary/scanner/winrm/winrm_cmd
-* modules/auxiliary/scanner/winrm/winrm_wql
-* modules/auxiliary/scanner/winrm/winrm_login
-* modules/auxiliary/scanner/winrm/winrm_auth_methods
-* modules/exploits/windows/winrm/winrm_script_exec
+* auxiliary/scanner/winrm/winrm_cmd
+* auxiliary/scanner/winrm/winrm_wql
+* auxiliary/scanner/winrm/winrm_login
+* auxiliary/scanner/winrm/winrm_auth_methods
+* exploits/windows/winrm/winrm_script_exec
 
 # chinese caidao
 ### Ports
