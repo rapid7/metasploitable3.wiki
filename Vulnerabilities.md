@@ -6,7 +6,7 @@
 
 ### Credentials
 * Username: admin
-* Password: vagrant
+* Password: sploit
 
 ### Access
 * On Metasploitable3, point your browser to http://localhost:4848.
