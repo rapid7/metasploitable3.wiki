@@ -63,11 +63,11 @@
 ### Vulnerabilities
 
 ### Modules
-* /auxiliary/scanner/http/tomcat_enum
-* /auxiliary/scanner/http/tomcat_mgr_login
-* /exploits/multi/http/tomcat_mgr_deploy
-* /exploits/multi/http/tomcat_mgr_upload
-* /post/windows/gather/enum_tomcat
+* auxiliary/scanner/http/tomcat_enum
+* auxiliary/scanner/http/tomcat_mgr_login
+* exploits/multi/http/tomcat_mgr_deploy
+* exploits/multi/http/tomcat_mgr_upload
+* post/windows/gather/enum_tomcat
 
 # Jenkins
 ### Ports
