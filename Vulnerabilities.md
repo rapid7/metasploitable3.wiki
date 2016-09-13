@@ -190,5 +190,4 @@
 ### Vulnerabilities
 
 ### Modules
-* exploits/multi/http/caidao_asp_backdoor_exec
 * auxiliary/scanner/http/caidao_bruteforce_login
