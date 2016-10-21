@@ -71,7 +71,7 @@
 
 # Jenkins
 ### Ports
-* 8383 - HTTP
+* 8484 - HTTP
 
 ### Credentials
 * None enabled by default
