@@ -31,7 +31,7 @@ To build Metasploitable 3:
 To re-build:
 You can easily wipe the system out and start over if you break something, or just want to start from scratch. Simply run the command `vagrant destroy` and it will delete the box from your virtualization platform. Running `vagrant up` again will re-create and re-provision the VM.
 
-## Vulnerable Services
+## Vulnerable Applications
 * [GlassFish](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#glassfish)
 * [Apache Struts](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#apache-struts)
 * [Tomcat](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#tomcat)
