@@ -41,6 +41,14 @@ You can easily wipe the system out and start over if you break something, or jus
 * [SSH](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#ssh)
 * [WinRM](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#winrm)
 * [chinese caidao](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#chinese-caidao)
+* ManageEngine
+* ElasticSearch
+* Apache Axis2
+* WebDAV
+* SNMP
+* MySQL
+* JMX
+* Wordpress
 
 ## Contributing
 Want to add more vulnerabilities to Metasploitable3, or just want to fix a few bugs? Check out [this page](https://github.com/rapid7/metasploitable3/wiki/Contributing) for more details.
