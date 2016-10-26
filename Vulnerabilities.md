@@ -191,3 +191,25 @@
 
 ### Modules
 * auxiliary/scanner/http/caidao_bruteforce_login
+
+# ManageEngine
+
+# ElasticSearch
+
+# Apache Axis2
+
+# WebDAV
+
+# SNMP
+
+# MySQL
+
+# JMX
+
+# Wordpress
+
+# SMB
+
+# Remote Desktop
+
+# PHPMyAdmin
