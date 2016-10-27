@@ -231,7 +231,6 @@ No credentials needed
 ### Access
 
 On Metasploitable3, point your browser to http://localhost:9200.
-Login with the above credentials.
 
 ### Start/Stop
 
