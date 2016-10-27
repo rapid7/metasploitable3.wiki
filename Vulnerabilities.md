@@ -243,6 +243,26 @@ On Metasploitable3, point your browser to http://localhost:9200.
 
 # Apache Axis2
 
+### Ports
+
+8282 - HTTP
+
+### Credentials
+
+No credentials needed
+
+### Access
+
+On Metasploitable3, point your browser to http://localhost:8282/axis2.
+
+### Start/Stop
+
+Log into Apache Tomcat, and start or stop from the application manager.
+
+### Modules
+
+* exploit/multi/http/axis2_deployer
+
 # WebDAV
 
 # SNMP
