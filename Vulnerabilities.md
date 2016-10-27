@@ -235,8 +235,8 @@ Login with the above credentials.
 
 ### Start/Stop
 
-* Stop: In command prompt, do ```net stop elasticsearch-service-x64"
-* Start: In command prompt, do ```net start elasticsearch-service-x64"
+* Stop: In command prompt, do ```net stop elasticsearch-service-x64```
+* Start: In command prompt, do ```net start elasticsearch-service-x64```
 
 ### Modules
 
