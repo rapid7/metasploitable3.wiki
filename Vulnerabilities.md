@@ -211,8 +211,8 @@ Login with the above credentials.
 
 ### Start/Stop
 
-* Stop: In command prompt, do ```net stop ManageEngine Desktop Central Server"
-* Start: In command prompt, do ```net start ManageEngine Desktop Central Server"
+* Stop: In command prompt, do ```net stop ManageEngine Desktop Central Server```
+* Start: In command prompt, do ```net start ManageEngine Desktop Central Server```
 
 ### Modules
 
