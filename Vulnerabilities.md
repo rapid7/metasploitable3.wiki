@@ -174,6 +174,7 @@
 * exploits/windows/winrm/winrm_script_exec
 
 # chinese caidao
+
 ### Ports
 * 80 - HTTP
 
@@ -193,6 +194,29 @@
 * auxiliary/scanner/http/caidao_bruteforce_login
 
 # ManageEngine
+
+### Ports
+
+8020 - HTTP
+
+### Credentials
+
+Username: admin
+Password: admin
+
+### Access
+
+On Metasploitable3, point your browser to http://localhost:8020.
+Login with the above credentials.
+
+### Start/Stop
+
+* Stop: In command prompt, do ```net stop ManageEngine Desktop Central Server"
+* Start: In command prompt, do ```net start ManageEngine Desktop Central Server"
+
+### Modules
+
+* exploit/windows/http/manageengine_connectionid_write
 
 # ElasticSearch
 
