@@ -220,6 +220,28 @@ Login with the above credentials.
 
 # ElasticSearch
 
+### Ports
+
+9200 - HTTP
+
+### Credentials
+
+No credentials needed
+
+### Access
+
+On Metasploitable3, point your browser to http://localhost:8020.
+Login with the above credentials.
+
+### Start/Stop
+
+* Stop: In command prompt, do ```net stop elasticsearch-service-x64"
+* Start: In command prompt, do ```net start elasticsearch-service-x64"
+
+### Modules
+
+* exploit/multi/elasticsearch/script_mvel_rce
+
 # Apache Axis2
 
 # WebDAV
