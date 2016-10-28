@@ -152,7 +152,7 @@
 
 # WinRM
 ### Ports
-* 5986 - HTTPS
+* 5985 - HTTPS
 
 ### Credentials
 * Any credentials valid for Metasploitable3 should work. See the list [here](https://github.com/rapid7/metasploitable3/wiki/Configuration#credentials)
