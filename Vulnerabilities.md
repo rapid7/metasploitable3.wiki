@@ -288,9 +288,73 @@ See the PR here: https://github.com/rapid7/metasploitable3/pull/16
 
 # SNMP
 
+### Ports
+
+161 - UDP
+
+### Credentials
+
+Community String: public
+
+### Access
+
+Load the auxiliary/scanner/snmp/snmp_enum module in Metasploit and to parse the SNMP data.
+
+### Start/Stop
+
+* Stop: In command prompt, do ```net stop snmp```
+* Start: In command prompt, do ```net start snmp```
+
+### Modules
+
+* auxiliary/scanner/snmp/snmp_enum
+
 # MySQL
 
+### Ports
+
+3306 - TCP
+
+### Credentials
+
+U: root
+P: <no password>
+
+### Access
+
+Use the mysql client to connect to port 3306 on Metasploitable3.
+
+### Start/Stop
+
+* Stop: In command prompt, do ```net stop wampmysql```
+* Start: In command prompt, do ```net start wampmysql```
+
+### Modules
+
+* windows/mysql/mysql_payload
+
 # JMX
+
+### Ports
+
+1617 - TCP
+
+### Credentials
+
+No credentials needed
+
+### Access
+
+Download the connector client and use the instructions found here: http://docs.oracle.com/javase/tutorial/jmx/remote/index.html
+
+### Start/Stop
+
+* Stop: In command prompt, do ```net stop jmx```
+* Start: In command prompt, do ```net start jmx```
+
+### Modules
+
+* multi/misc/java_jmx_server
 
 # Wordpress
 
@@ -318,10 +382,6 @@ On Metasploitable3, point your browser to http://localhost:8585/wordpress.
 ### Modules
 
 * unix/webapp/wp_ninja_forms_unauthenticated_file_upload
-
-# SMB
-
-# Remote Desktop
 
 # PHPMyAdmin
 
