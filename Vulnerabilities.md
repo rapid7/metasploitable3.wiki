@@ -265,6 +265,27 @@ Log into Apache Tomcat, and start or stop from the application manager.
 
 # WebDAV
 
+### Ports
+
+8585 - HTTP
+
+### Credentials
+
+No credentials needed
+
+### Access
+
+See the PR here: https://github.com/rapid7/metasploitable3/pull/16
+
+### Start/Stop
+
+* Stop: In command prompt, do ```net stop wampapache```
+* Start: In command prompt, do ```net start wampapache```
+
+### Modules
+
+* auxiliary/scanner/http/http_put (see https://github.com/rapid7/metasploitable3/pull/16)
+
 # SNMP
 
 # MySQL
@@ -273,8 +294,55 @@ Log into Apache Tomcat, and start or stop from the application manager.
 
 # Wordpress
 
+### Ports
+
+8585 - HTTP
+
+### Credentials
+
+No credentials needed
+
+### Access
+
+On Metasploitable3, point your browser to http://localhost:8585/wordpress.
+
+### Start/Stop
+
+* Stop: In command prompt, do ```net stop wampapache```
+* Start: In command prompt, do ```net start wampapache```
+
+### Vulnerable Plugins
+
+* NinjaForms 2.9.42
+
+### Modules
+
+* unix/webapp/wp_ninja_forms_unauthenticated_file_upload
+
 # SMB
 
 # Remote Desktop
 
 # PHPMyAdmin
+
+### Ports
+
+8585 - HTTP
+
+### Credentials
+
+U: root
+P: <no password>
+
+### Access
+
+On Metasploitable3, point your browser to http://localhost:8585/phpmyadmin.
+
+### Start/Stop
+
+* Stop: In command prompt, do ```net stop wampapache```
+* Start: In command prompt, do ```net start wampapache```
+
+### Modules
+
+* multi/http/phpmyadmin_preg_replace
