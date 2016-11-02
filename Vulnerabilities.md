@@ -16,8 +16,8 @@
 * Stop: Open task manager and kill the java.exe process running glassfish
 * Start: Go to Task Scheduler and find the corresponding task. Right-click and select Run.
 
-### Vulnerabilities
-
+### Vulnerability IDs
+* CVE-2011-0807
 
 ### Modules
 * exploits/multi/http/glassfish_deployer
@@ -40,7 +40,8 @@
 * Stop: Open services.msc. Stop the Apache Tomcat 8.0 Tomcat8 service.
 * Start: Open services.msc. Start the Apache Tomcat 8.0 Tomcat8 service.
 
-### Vulnerabilities
+### Vulnerability IDs
+* CVE-2016-3087
 
 ### Modules
 * exploit/multi/http/struts_dmi_rest_exec
@@ -60,7 +61,9 @@
 * Stop: Open services.msc. Stop the Apache Tomcat 8.0 Tomcat8 service.
 * Start: Open services.msc. Start the Apache Tomcat 8.0 Tomcat8 service.
 
-### Vulnerabilities
+### Vulnerability IDs
+* CVE-2009-3843
+* CVE-2009-4189
 
 ### Modules
 * auxiliary/scanner/http/tomcat_enum
@@ -83,8 +86,6 @@
 * Stop: Open services.msc. Stop the jenkins service.
 * Start: Open services.msc. Start the jenkins service.
 
-### Vulnerabilities
-
 ### Modules
 * exploits/multi/http/jenkins_script_console
 * auxiliary/scanner/http/jenkins_enum
@@ -105,7 +106,7 @@
 * Stop: Open services.msc. Stop the World Wide Web Publishing service.
 * Start: Open services.msc. Start the World Wide Web Publishing service.
 
-### Vulnerabilities
+### Vulnerability IDs
 * CVE-2015-1635
 
 ### Modules
@@ -174,7 +175,6 @@
 * exploits/windows/winrm/winrm_script_exec
 
 # chinese caidao
-
 ### Ports
 * 80 - HTTP
 
@@ -188,13 +188,10 @@
 * Stop: Open services.msc. Stop the World Wide Web Publishing service.
 * Start: Open services.msc. Start the World Wide Web Publishing service.
 
-### Vulnerabilities
-
 ### Modules
 * auxiliary/scanner/http/caidao_bruteforce_login
 
 # ManageEngine
-
 ### Ports
 
 8020 - HTTP
@@ -214,12 +211,14 @@ Login with the above credentials.
 * Stop: In command prompt, do ```net stop ManageEngine Desktop Central Server```
 * Start: In command prompt, do ```net start ManageEngine Desktop Central Server```
 
+### Vulnerability IDs
+* CVE-2015-8249
+
 ### Modules
 
 * exploit/windows/http/manageengine_connectionid_write
 
 # ElasticSearch
-
 ### Ports
 
 9200 - HTTP
@@ -237,12 +236,15 @@ On Metasploitable3, point your browser to http://localhost:9200.
 * Stop: In command prompt, do ```net stop elasticsearch-service-x64```
 * Start: In command prompt, do ```net start elasticsearch-service-x64```
 
+### Vulnerability IDs
+
+* CVE-2014-3120
+
 ### Modules
 
 * exploit/multi/elasticsearch/script_mvel_rce
 
 # Apache Axis2
-
 ### Ports
 
 8282 - HTTP
@@ -258,6 +260,10 @@ On Metasploitable3, point your browser to http://localhost:8282/axis2.
 ### Start/Stop
 
 Log into Apache Tomcat, and start or stop from the application manager.
+
+### Vulnerability IDs
+
+* CVE-2010-0219
 
 ### Modules
 
@@ -352,6 +358,10 @@ Download the connector client and use the instructions found here: http://docs.o
 * Stop: In command prompt, do ```net stop jmx```
 * Start: In command prompt, do ```net start jmx```
 
+### Vulnerability IDs
+
+* CVE-2015-2342
+
 ### Modules
 
 * multi/misc/java_jmx_server
@@ -377,7 +387,7 @@ On Metasploitable3, point your browser to http://localhost:8585/wordpress.
 
 ### Vulnerable Plugins
 
-* NinjaForms 2.9.42
+* NinjaForms 2.9.42 - CVE-2016-1209
 
 ### Modules
 
@@ -402,6 +412,10 @@ On Metasploitable3, point your browser to http://localhost:8585/phpmyadmin.
 
 * Stop: In command prompt, do ```net stop wampapache```
 * Start: In command prompt, do ```net start wampapache```
+
+### Vulnerability IDs
+
+* CVE-2013-3238
 
 ### Modules
 
