@@ -93,7 +93,6 @@
 # IIS
 ### Ports
 * 80 - HTTP
-* 443 - HTTPS
 
 ### Credentials
 * U: vagrant
