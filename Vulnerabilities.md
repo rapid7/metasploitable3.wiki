@@ -409,6 +409,28 @@ On Metasploitable3, point your browser to http://localhost:8585/wordpress.
 
 * unix/webapp/wp_ninja_forms_unauthenticated_file_upload
 
+# Remote Desktop
+
+### Ports
+
+3389 - RDP
+
+### Credentials
+
+Any Windows credentials
+
+### Access
+
+Use a remote desktop client. Either your OS already has one, or download a 3rd party.
+
+### Start/Stop
+
+* Stop: ```net stop rdesktop```
+* Start: ```net start rdesktop```
+
+### Modules
+N/A
+
 # PHPMyAdmin
 
 ### Ports
