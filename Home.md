@@ -37,7 +37,7 @@ You can easily wipe the system out and start over if you break something, or jus
 * [Tomcat](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#tomcat)
 * [Jenkins](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#jenkins)
 * [IIS FTP](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#iis---ftp)
-* [IIS HTTP](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#iis)
+* [IIS HTTP](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#iis---http)
 * [psexec](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#psexec)
 * [SSH](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#ssh)
 * [WinRM](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#winrm)
