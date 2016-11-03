@@ -41,17 +41,17 @@ You can easily wipe the system out and start over if you break something, or jus
 * [SSH](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#ssh)
 * [WinRM](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#winrm)
 * [chinese caidao](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#chinese-caidao)
-* ManageEngine
-* ElasticSearch
-* Apache Axis2
-* WebDAV
-* SNMP
-* MySQL
-* JMX
-* Wordpress
-* SMB
+* [ManageEngine](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#manageengine)
+* [ElasticSearch](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#elasticsearch)
+* [Apache Axis2](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#apache-axis2)
+* [WebDAV](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#webdav)
+* [SNMP](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#snmp)
+* [MySQL](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#mysql)
+* [JMX](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#jmx)
+* [Wordpress](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#wordpress)
+* [SMB](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#psexec)
 * Remote Desktop
-* PHPMyAdmin
+* [PHPMyAdmin](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#phpmyadmin)
 
 
 
