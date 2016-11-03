@@ -51,7 +51,7 @@ You can easily wipe the system out and start over if you break something, or jus
 * [JMX](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#jmx)
 * [Wordpress](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#wordpress)
 * [SMB](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#psexec)
-* Remote Desktop
+* [Remote Desktop](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#remote-desktop)
 * [PHPMyAdmin](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#phpmyadmin)
 
 
