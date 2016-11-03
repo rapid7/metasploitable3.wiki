@@ -90,7 +90,24 @@
 * exploits/multi/http/jenkins_script_console
 * auxiliary/scanner/http/jenkins_enum
 
-# IIS
+# IIS - FTP
+### Ports
+* 21 - FTP
+
+### Credentials
+Windows credentials
+
+### Access
+Any FTP client should work
+
+### Start/Stop
+* Stop: ```net stop msftpsvc```
+* Start: ```net start msftpsvc```
+
+### Modules
+* auxiliary/scanner/ftp/ftp_login
+
+# IIS - HTTP
 ### Ports
 * 80 - HTTP
 
