@@ -12,21 +12,7 @@ There are a lot of benefits to this new method of building. We can easily apply 
 
 ## Building Metasploitable 3
 
-Now that we've covered the what and the why, let's take a look at the requirements for running Metasploitable 3:
-
-* [Packer](https://www.packer.io/intro/getting-started/setup.html)
-* [Vagrant](https://www.vagrantup.com/docs/installation/) NOTE: There is a bug in the latest version of Vagrant that is causing the provisioning to fail. This can be worked around by using Vagrant 1.8.1.
-* [Vagrant Reload Plugin](https://github.com/aidanns/vagrant-reload#installation)
-* [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
-* Internet connection
-
-To build Metasploitable 3:
-
-1. Clone this repo and navigate to the main directory.
-2. Build the base VM image by running `packer build windows_2008_r2.json`. This will take a while the first time you run it since it has to download the OS installation ISO.
-3. After the base Vagrant box is created you need to add it to your Vagrant environment. This can be done with the command `vagrant box add windows_2008_r2_virtualbox.box --name=metasploitable3`.
-4. To start the VM, run the command `vagrant up`. This will start up the VM and run all of the installation and configuration scripts necessary to set everything up. This takes about 10 minutes.
-5. Once this process completes, you can open up the VM within VirtualBox and login. The default credentials are U: vagrant and P: vagrant.
+The most up to date build instructions can be found in [the README](https://github.com/rapid7/metasploitable3/blob/master/README.md).
 
 To re-build:
 You can easily wipe the system out and start over if you break something, or just want to start from scratch. Simply run the command `vagrant destroy` and it will delete the box from your virtualization platform. Running `vagrant up` again will re-create and re-provision the VM.
