@@ -17,6 +17,16 @@ The most up to date build instructions can be found in [the README](https://gith
 To re-build:
 You can easily wipe the system out and start over if you break something, or just want to start from scratch. Simply run the command `vagrant destroy` and it will delete the box from your virtualization platform. Running `vagrant up` again will re-create and re-provision the VM.
 
+Windows Product Keys:
+
+The Autounattend.xml files are configured to work correctly with trial ISOs (which will be downloaded and cached for you the first time you perform a packer build). If you would like to use retail or volume license ISOs, you need to update the UserData>ProductKey element as follows:
+
+* Open the Autounattend.xml file for the OS you are trying to build in metasploitable3/answer_files/<os>/Autounattend.xml
+* Uncomment the <Key>...</Key> element
+* Insert your product key into the Key element
+
+If you are going to configure your VM as a KMS client, you can use the product keys at http://technet.microsoft.com/en-us/library/jj612867.aspx. These are the default values used in the Key element.
+
 ## Vulnerable Applications and Services
 * [GlassFish](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#glassfish)
 * [Apache Struts](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#apache-struts)
