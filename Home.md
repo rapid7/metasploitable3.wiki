@@ -27,6 +27,10 @@ The Autounattend.xml files are configured to work correctly with trial ISOs (whi
 
 If you are going to configure your VM as a KMS client, you can use the product keys at http://technet.microsoft.com/en-us/library/jj612867.aspx. These are the default values used in the Key element.
 
+Running in an ESXi VM:
+
+If you would like to run Metasploitable on an ESXi VM, you must add the following line to the VM's *.vmx file: `vhv.enable = "TRUE"` That will enable virtualization in the VM; the best way to edit that file is to enable SSH on the host and SSH onto the ESXi host and cd into `/vmfs/volumes`.  Once that line has been added, you can install Vagrant, Packer, and VirtualBox, then run the provided script.
+
 ## Vulnerable Applications and Services
 * [GlassFish](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#glassfish)
 * [Apache Struts](https://github.com/rapid7/metasploitable3/wiki/Vulnerabilities#apache-struts)
