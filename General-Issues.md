@@ -1,4 +1,4 @@
-# General issues:
+## Common issues:
 
 * **No memory:** The VM itself requires minimum of 2 GB. When the system fails to allot 2GB of RAM, the VM hangs - most commonly while waiting for SSH. (View comment by [moj0x0](https://github.com/rapid7/metasploitable3/issues/20#issuecomment-262056505) on issue [#20](https://github.com/rapid7/metasploitable3/issues/20))
 * **Waiting for SSH takes a long time:** It is found to occur on different operating systems. Possible solution is to manually login via rdp and start `ssh-agent.exe` at the location `C:\Program Files\OpenSSH\bin\`. (So many issues. Look at longest issue thread [#20](https://github.com/rapid7/metasploitable3/issues/20))
