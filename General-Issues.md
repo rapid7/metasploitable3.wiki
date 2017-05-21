@@ -6,6 +6,7 @@
 * **C:\Vagrant\... not present:** Guest Additions should be installed, so that Vagrant folder on the host system could be shared with the VM. (Issue [#75](https://github.com/rapid7/metasploitable3/issues/75))
 * **Non-Latin characters:** Vagrant doesn’t work properly when you run it on a machine which contains non-Latin characters. There are different stages where vagrant build fails on a system with non-Latin characters in absolute file paths. 
 * **Fail to install Chocolatey:** Known bug with VirtualBox 5.1.16 which fails to install chocolatey. Upgrade to 5.1.18 (Issue [#97](https://github.com/rapid7/metasploitable3/issues/97))
+* **Error during installation of tomcat:** Known bug with chocolatey which produces verbose XML output. *The error does not affect the installation of tomcat.* (Issue [#74](https://github.com/rapid7/metasploitable3/issues/74))
 
 ### Mac OS X
 
