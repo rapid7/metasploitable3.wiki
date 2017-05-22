@@ -19,9 +19,9 @@
 
 ### Linux
 
-* On Linux systems (particularly Arch Linux), the Vagrant which comes with the OS does not contain support for winrm. Possible solution: remove and install from its official website or install plugins `vagrant plugin install winrm winrm-fs` (Arch Linux users, refer [comment](https://github.com/rapid7/metasploitable3/issues/75#issuecomment-271990248) on issue [#75](https://github.com/rapid7/metasploitable3/issues/75))
-* In Kali Linux and other Linux distros, VirtualBox installed via `apt-get install virtualbox` is known to create issues during the build process, instead download and execute the `VirtualBox-5.1.xx-xxxxxx-Linux_amd64.run` file from the website (Refer comments by [pat-riot](https://github.com/rapid7/metasploitable3/issues/45#issuecomment-261053370) and [maximilli4n](https://github.com/rapid7/metasploitable3/issues/45#issuecomment-261053520) on issue [#45](https://github.com/rapid7/metasploitable3/issues/45))
-
+* On Linux systems (**particularly Arch Linux**), the Vagrant which comes with the OS does not contain support for winrm. **Possible solution:** remove and install from its official website or install plugins `vagrant plugin install winrm winrm-fs` (Arch Linux users, refer [comment](https://github.com/rapid7/metasploitable3/issues/75#issuecomment-271990248) on issue [#75](https://github.com/rapid7/metasploitable3/issues/75))
+* In **Kali Linux** and other Linux distros, VirtualBox installed via `apt-get install virtualbox` is known to create issues during the build process, instead download and execute the `VirtualBox-5.1.xx-xxxxxx-Linux_amd64.run` file from the website (Refer comments by [pat-riot](https://github.com/rapid7/metasploitable3/issues/45#issuecomment-261053370) and [maximilli4n](https://github.com/rapid7/metasploitable3/issues/45#issuecomment-261053520) on issue [#45](https://github.com/rapid7/metasploitable3/issues/45))
+* In **Cent OS and Fedora**, there is a preinstalled package named `packer` which may collide with the packer executable required for setting up Metasploitable 3. Please follow the installation steps provided in [this comment](https://github.com/rapid7/metasploitable3/issues/128#issuecomment-303001959). (Refer [#128](https://github.com/rapid7/metasploitable3/issues/128))
 ***
 
 ## Current supported versions:
