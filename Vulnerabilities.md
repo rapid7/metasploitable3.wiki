@@ -458,3 +458,23 @@ On Metasploitable3, point your browser to http://localhost:8585/phpmyadmin.
 ### Modules
 
 * multi/http/phpmyadmin_preg_replace
+
+# Ruby on Rails
+### Ports
+* 3000- HTTP
+
+### Credentials
+N/A
+
+### Access
+* On Metasploitable3, point your browser to http://localhost:3000.
+
+### Start/Stop
+* Stop: Open task manager and kill the ruby.exe process
+* Start: Go to Task Scheduler and find the corresponding task. Right-click and select Run.
+
+### Vulnerability IDs
+* CVE-2015-3224
+
+### Modules
+* exploit/multi/http/rails_web_console_v2_code_exec
