@@ -11,6 +11,7 @@
 ### Mac OS X
 
 * **Force shutdown of VM:** There is a known bug with Vagrant 1.8.5 which results in force shutdown of VM. Please use 1.9.1 (Refer comment by [jbarnett-r7](https://github.com/rapid7/metasploitable3/issues/4#issuecomment-248085280) on issue [#4](https://github.com/rapid7/metasploitable3/issues/4))
+* **Failure to start glassfish service on VMware Fusion 10:** There is a known issue in VMware Fusion 10 that results in failure to provision glassfish resulting in abort of VM creation.  Current workaround is to build using VMware Fusion 9.x
 
 ### Windows 10
 
