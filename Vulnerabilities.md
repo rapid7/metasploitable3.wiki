@@ -80,7 +80,7 @@
 * None enabled by default
 
 ### Access
-* Point your browser on Metasploitable3 to http://localhost:8383.
+* Point your browser on Metasploitable3 to http://localhost:8484.
 
 ### Start/Stop
 * Stop: Open services.msc. Stop the jenkins service.
