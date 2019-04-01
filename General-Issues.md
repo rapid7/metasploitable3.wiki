@@ -28,6 +28,6 @@
 ## Current supported versions:
 Software | Version
 ----|----
-Packer | 1.2.3
+Packer | 1.3.4
 Vagrant | 1.9.1
 VirtualBox | 5.2.8 (5.1.14 is awesome as it had least issues)
